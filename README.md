@@ -1,3 +1,35 @@
+## Evidence and Conclusion Ontology · Independent study guide
+
+[Explore Evidence and Conclusion Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#eco-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/eco/) · [Publisher resource](https://obofoundry.org/ontology/eco.html)
+
+2026-12-15 · ECO developers. Release OWL, including its merged imports. [Publisher download](https://raw.githubusercontent.com/evidenceontology/evidenceontology/5cd4fc91f37c265907975229aa5ab9989e7bdab1/eco.owl)
+
+<p align="center"><a href="https://thompson-axiomata.github.io/evidenceontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/evidenceontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Evidence and Conclusion Ontology, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/evidenceontology/) · 2,217 classes, 3 properties |
+| **Persistent IRI** | <http://purl.obolibrary.org/obo/eco.owl> ([OBO PURL](https://obofoundry.org/id-policy)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/eco> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/eco/> |
+| **License** | [CC0 1.0](https://obofoundry.org/ontology/eco.html) |
+
+State what kind of evidence supports a claim, and whether a curator or a program made the assertion.
+
+```mermaid
+flowchart LR
+    A["Gene annotation"] -->|"supported by"| B["Knockout experiment"]
+    B -->|"asserted by"| C["Curator"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This Thompson Axiomata fork follows [evidenceontology/evidenceontology](https://github.com/evidenceontology/evidenceontology) at [`5cd4fc91f3`](https://github.com/evidenceontology/evidenceontology/commit/5cd4fc91f37c265907975229aa5ab9989e7bdab1). The diagram, documentation and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/evidenceontology/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=evidenceontology">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=evidenceontology">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=evidenceontology">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=evidenceontology">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=evidenceontology">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=evidenceontology">Book a call</a></p>
+
+---
+
 [![Build Status](https://github.com/evidenceontology/evidenceontology/workflows/ECO%20Test/badge.svg)](https://github.com/evidenceontology/evidenceontology/actions)
 
 **_ECO is free for all to use without restriction: see **CC0** information below._**
