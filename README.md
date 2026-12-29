@@ -1,8 +1,12 @@
-## Evidence and Conclusion Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Evidence and Conclusion Ontology · Independent study guide
 
 [Explore Evidence and Conclusion Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#eco-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/eco/) · [Publisher resource](https://obofoundry.org/ontology/eco.html)
 
 2026-12-15 · ECO developers. Release OWL, including its merged imports. [Publisher download](https://raw.githubusercontent.com/evidenceontology/evidenceontology/5cd4fc91f37c265907975229aa5ab9989e7bdab1/eco.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Evidence and Conclusion Ontology (ECO) architecture: top level, reused ontologies, evidence"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/evidenceontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/evidenceontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Evidence and Conclusion Ontology, 32 of its best-connected classes"></a></p>
 

@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 1141" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">Evidence and Conclusion Ontology (ECO) architecture</title>
+<desc id="d">Top level: Continuants, Occurrents; Reused ontologies: Gene Ontology, OBI investigations, Information artifacts (IAO), PATO qualities; Evidence: Experimental evidence, Computational evidence, Similarity evidence, Inferential evidence, Combinatorial evidence, Documented statement, High throughput evidence, Assertion method</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Evidence and Conclusion Ontology (ECO)</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Kinds of evidence behind scientific claims</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">3,320 classes · 50 properties</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Top level</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Basic Formal Ontology,</text>
+<text x="46.0" y="251.0" font-size="13" fill="#4c5d69" font-weight="400">ISO/IEC 21838-2</text>
+<rect x="24" y="384.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="384.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="418.0" font-size="18" fill="#23617a" font-weight="700">Reused ontologies</text>
+<text x="46.0" y="441.0" font-size="13" fill="#4c5d69" font-weight="400">Terms imported from other</text>
+<text x="46.0" y="459.0" font-size="13" fill="#4c5d69" font-weight="400">OBO projects</text>
+<rect x="24" y="617.0" width="1710.0" height="410.0" rx="16" fill="#e2f3f1"/><rect x="24" y="617.0" width="6" height="410.0" rx="3" fill="#008881"/>
+<text x="46.0" y="651.0" font-size="18" fill="#008881" font-weight="700">Evidence</text>
+<text x="46.0" y="674.0" font-size="13" fill="#4c5d69" font-weight="400">How a claim was supported</text>
+<path d="M1549.0 404.0L1549.0 381.0Q1549.0 372.0 1540.0 372.0L1184.0 372.0Q1175.0 372.0 1175.0 363.0L1175.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1201.0 404.0L1201.0 381.0Q1201.0 372.0 1192.0 372.0L1184.0 372.0Q1175.0 372.0 1175.0 363.0L1175.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M817.0 404.0L817.0 381.0Q817.0 372.0 808.0 372.0L800.0 372.0Q791.0 372.0 791.0 363.0L791.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M451.0 404.0L451.0 381.0Q451.0 372.0 460.0 372.0L782.0 372.0Q791.0 372.0 791.0 363.0L791.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1147.0 637.0L1147.0 615.8Q1147.0 606.8 1138.0 606.8L800.0 606.8Q791.0 606.8 791.0 597.8L791.0 516.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M827.0 749.0L827.0 856.8Q827.0 865.8 836.0 865.8L1532.0 865.8Q1541.0 865.8 1541.0 856.8L1541.0 749.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 895.0L1549.0 816.4Q1549.0 807.4 1540.0 807.4L1220.0 807.4Q1211.0 807.4 1211.0 798.4L1211.0 749.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1139.0 749.0L1139.0 827.6Q1139.0 836.6 1130.0 836.6L844.0 836.6Q835.0 836.6 835.0 845.6L835.0 895.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1139.0 749.0L1139.0 827.6Q1139.0 836.6 1130.0 836.6L844.0 836.6Q835.0 836.6 835.0 845.6L835.0 895.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1183.0 637.0L1183.0 551.2Q1183.0 546.2 1188.0 546.2L1188.0 546.2Q1193.0 546.2 1193.0 541.2L1193.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1183.0 637.0L1183.0 551.2Q1183.0 546.2 1188.0 546.2L1188.0 546.2Q1193.0 546.2 1193.0 541.2L1193.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1219.0 637.0L1219.0 585.5Q1219.0 576.5 1228.0 576.5L1532.0 576.5Q1541.0 576.5 1541.0 567.5L1541.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1219.0 637.0L1219.0 585.5Q1219.0 576.5 1228.0 576.5L1532.0 576.5Q1541.0 576.5 1541.0 567.5L1541.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M799.0 749.0L799.0 769.2Q799.0 778.2 799.0 787.2L799.0 895.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M799.0 749.0L799.0 769.2Q799.0 778.2 799.0 787.2L799.0 895.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1165.0 404.0L1165.0 349.0Q1165.0 340.0 1156.0 340.0L836.0 340.0Q827.0 340.0 827.0 331.0L827.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1165.0 404.0L1165.0 349.0Q1165.0 340.0 1156.0 340.0L836.0 340.0Q827.0 340.0 827.0 331.0L827.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M443.0 749.0L443.0 798.4Q443.0 807.4 452.0 807.4L754.0 807.4Q763.0 807.4 763.0 816.4L763.0 895.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M443.0 749.0L443.0 798.4Q443.0 807.4 452.0 807.4L754.0 807.4Q763.0 807.4 763.0 816.4L763.0 895.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1165.0 895.0L1165.0 816.4Q1165.0 807.4 1156.0 807.4L880.0 807.4Q871.0 807.4 871.0 816.4L871.0 895.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1165.0 895.0L1165.0 816.4Q1165.0 807.4 1156.0 807.4L880.0 807.4Q871.0 807.4 871.0 816.4L871.0 895.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1157.0 516.0L1157.0 567.5Q1157.0 576.5 1148.0 576.5L836.0 576.5Q827.0 576.5 827.0 567.5L827.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1157.0 516.0L1157.0 567.5Q1157.0 576.5 1148.0 576.5L836.0 576.5Q827.0 576.5 827.0 567.5L827.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1201.0 895.0L1201.0 787.2Q1201.0 778.2 1192.0 778.2L1184.0 778.2Q1175.0 778.2 1175.0 769.2L1175.0 749.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1201.0 895.0L1201.0 787.2Q1201.0 778.2 1192.0 778.2L1184.0 778.2Q1175.0 778.2 1175.0 769.2L1175.0 749.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="954.9" y="825.6" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="987.0" y="841.1" font-size="13" fill="#8a4315" text-anchor="middle">used in</text>
+<rect x="1104.1" y="535.2" width="167.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1188.0" y="550.8" font-size="13" fill="#8a4315" text-anchor="middle">is specified output of</text>
+<rect x="1344.4" y="565.5" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1380.0" y="581.0" font-size="13" fill="#8a4315" text-anchor="middle">is about</text>
+<rect x="766.9" y="767.2" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="799.0" y="782.7" font-size="13" fill="#8a4315" text-anchor="middle">used in</text>
+<rect x="960.4" y="329.0" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="996.0" y="344.5" font-size="13" fill="#8a4315" text-anchor="middle">realizes</text>
+<rect x="570.9" y="796.4" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="603.0" y="811.9" font-size="13" fill="#8a4315" text-anchor="middle">used in</text>
+<rect x="985.9" y="796.4" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1018.0" y="811.9" font-size="13" fill="#8a4315" text-anchor="middle">used in</text>
+<rect x="915.0" y="565.5" width="154.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="992.0" y="581.0" font-size="13" fill="#8a4315" text-anchor="middle">has specified output</text>
+<rect x="1152.4" y="767.2" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1188.0" y="782.7" font-size="13" fill="#8a4315" text-anchor="middle">has part</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Continuants</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">14</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >independent continuant</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >specifically dependent continuant</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >generically dependent continuant</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Occurrents</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >process</text>
+<rect x="1423.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1423.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1435.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Gene Ontology</text>
+<text x="1647.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">560</text>
+<text x="1435.0" y="458.0" font-size="13.5" fill="#19242d" >biological process</text>
+<text x="1435.0" y="479.0" font-size="13.5" fill="#19242d" >molecular function</text>
+<text x="1435.0" y="500.0" font-size="13.5" fill="#19242d" >cellular component</text>
+<rect x="1057.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="427.0" font-size="15" fill="#fff" font-weight="700">OBI investigations</text>
+<text x="1281.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">449</text>
+<text x="1069.0" y="458.0" font-size="13.5" fill="#19242d" >planned process</text>
+<text x="1069.0" y="479.0" font-size="13.5" fill="#19242d" >processed material</text>
+<text x="1069.0" y="500.0" font-size="13.5" fill="#19242d" >evaluant role</text>
+<rect x="691.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="703.0" y="427.0" font-size="13" fill="#fff" font-weight="700">Information artifacts (IAO)</text>
+<text x="915.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">20</text>
+<text x="703.0" y="458.0" font-size="13.5" fill="#19242d" >information content entity</text>
+<text x="703.0" y="479.0" font-size="13.5" fill="#19242d" >information carrier</text>
+<text x="703.0" y="500.0" font-size="13.5" fill="#19242d" >material information bearer</text>
+<rect x="325.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M325.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="337.0" y="427.0" font-size="15" fill="#fff" font-weight="700">PATO qualities</text>
+<text x="549.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">14</text>
+<text x="337.0" y="458.0" font-size="13.5" fill="#19242d" >physical quality</text>
+<text x="337.0" y="479.0" font-size="13.5" fill="#19242d" >organismal quality</text>
+<rect x="1057.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Experimental evidence</text>
+<text x="1281.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,840</text>
+<text x="1069.0" y="691.0" font-size="13.5" fill="#19242d" >direct assay evidence</text>
+<text x="1069.0" y="712.0" font-size="13.5" fill="#19242d" >experimental phenotypic evidence</text>
+<text x="1069.0" y="733.0" font-size="13.5" fill="#19242d" >expression pattern evidence</text>
+<rect x="1423.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Computational evidence</text>
+<text x="1647.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">51</text>
+<text x="1435.0" y="691.0" font-size="13.5" fill="#19242d" >machine learning method evidence</text>
+<text x="1435.0" y="712.0" font-size="13.5" fill="#19242d" >string-matching method evidence</text>
+<text x="1435.0" y="733.0" font-size="13.5" fill="#19242d" >quantum mechanics simulation evi…</text>
+<rect x="691.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Similarity evidence</text>
+<text x="915.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">123</text>
+<text x="703.0" y="691.0" font-size="13.5" fill="#19242d" >sequence similarity evidence</text>
+<text x="703.0" y="712.0" font-size="13.5" fill="#19242d" >phenotypic similarity evidence</text>
+<text x="703.0" y="733.0" font-size="13.5" fill="#19242d" >phylogenetic evidence</text>
+<rect x="325.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Inferential evidence</text>
+<text x="549.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">90</text>
+<text x="337.0" y="691.0" font-size="13.5" fill="#19242d" >curator inference</text>
+<text x="337.0" y="712.0" font-size="13.5" fill="#19242d" >computational inference</text>
+<text x="337.0" y="733.0" font-size="13.5" fill="#19242d" >inference of MHC restriction bas…</text>
+<rect x="1057.0" y="895.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 905.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="918.0" font-size="15" fill="#fff" font-weight="700">Combinatorial evidence</text>
+<text x="1281.0" y="918.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">51</text>
+<text x="1069.0" y="949.0" font-size="13.5" fill="#19242d" >combinatorial computational and…</text>
+<text x="1069.0" y="970.0" font-size="13.5" fill="#19242d" >combinatorial experimental evide…</text>
+<text x="1069.0" y="991.0" font-size="13.5" fill="#19242d" >combinatorial computational evid…</text>
+<rect x="325.0" y="895.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 905.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="918.0" font-size="15" fill="#fff" font-weight="700">Documented statement</text>
+<text x="549.0" y="918.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">38</text>
+<text x="337.0" y="949.0" font-size="13.5" fill="#19242d" >author statement</text>
+<text x="337.0" y="970.0" font-size="13.5" fill="#19242d" >self-reported individual&#x27;s state…</text>
+<text x="337.0" y="991.0" font-size="13.5" fill="#19242d" >imported information</text>
+<rect x="1423.0" y="895.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 905.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="918.0" font-size="15" fill="#fff" font-weight="700">High throughput evidence</text>
+<text x="1647.0" y="918.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">18</text>
+<text x="1435.0" y="949.0" font-size="13.5" fill="#19242d" >high throughput direct assay evi…</text>
+<text x="1435.0" y="970.0" font-size="13.5" fill="#19242d" >high throughput cell biology evi…</text>
+<text x="1435.0" y="991.0" font-size="13.5" fill="#19242d" >high throughput mutant phenotypi…</text>
+<rect x="691.0" y="895.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 905.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="918.0" font-size="15" fill="#fff" font-weight="700">Assertion method</text>
+<text x="915.0" y="918.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">3</text>
+<text x="703.0" y="949.0" font-size="13.5" fill="#19242d" >automatic assertion</text>
+<text x="703.0" y="970.0" font-size="13.5" fill="#19242d" >manual assertion</text>
+<text x="46.0" y="1065.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 1061.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="1065.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 1061.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="1065.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="1065.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 1085.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="1113.0" font-size="13" fill="#4c5d69" >Source: ECO, repository release</text>
+<text x="1712.0" y="1113.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>
